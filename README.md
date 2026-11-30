@@ -6,24 +6,6 @@
     Architecting robust generative AI systems, high-throughput backend APIs, and modern full-stack web applications.
   </p>
 
-  <h2 id="datetime"></h2>
-
-  <script>
-  function updateDateTime() {
-      const now = new Date();
-
-      document.getElementById("datetime").innerText =
-          now.toLocaleString('en-IN', {
-              timeZone: 'Asia/Kolkata',
-              dateStyle: 'full',
-              timeStyle: 'medium'
-          });
-  }
-
-  updateDateTime();
-  setInterval(updateDateTime, 1000);
-  </script>
-
   <p align="center">
     <a href="https://linkedin.com/in/akhilcharankumar"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:akhilcharankumar001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
