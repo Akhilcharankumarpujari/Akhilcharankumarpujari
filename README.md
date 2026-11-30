@@ -14,7 +14,6 @@
 
   <p align="center">
     <img src="https://img.shields.io/badge/Location-Visakhapatnam%2C%20India-blue?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-    <img src="https://img.shields.io/badge/Timezone-IST%20(GMT%2B5%3A30)-ff9900?style=flat-square&logo=clockify&logoColor=white" alt="Timezone" />
   </p>
 </div>
 
