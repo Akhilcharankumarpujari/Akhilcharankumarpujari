@@ -35,6 +35,8 @@
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
 #### Backend & Databases
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -69,19 +71,6 @@
 | **[gate-pass-system](https://github.com/Akhilcharankumarpujari/gate-pass-system)** | Access management and digital pass approval workflow system | `HTML` • `CSS` • `JavaScript` |
 | **[RFID-Access-System](https://github.com/Akhilcharankumarpujari/RFID-Access-System)** | Hardware access control and verification system with RFID integration | `C++` • `Embedded` • `Hardware` |
 | **[MQTT-Bluetooth](https://github.com/Akhilcharankumarpujari/MQTT-Bluetooth)** | Wireless IoT messaging and communication bridge | `C++` • `MQTT` • `Bluetooth` |
-
----
-
-### 📊 GitHub Activity & Metrics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Akhilcharankumarpujari&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Akhil's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akhilcharankumarpujari&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Akhilcharankumarpujari&theme=radical&hide_border=true" alt="GitHub Streak" width="96%" />
-</div>
 
 ---
 
