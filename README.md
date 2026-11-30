@@ -11,6 +11,17 @@
     <a href="mailto:akhilcharankumar001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://github.com/Akhilcharankumarpujari"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   </p>
+
+  <p align="center">
+    <img src="https://img.shields.io/badge/Location-Visakhapatnam%2C%20India-blue?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+    <img src="https://img.shields.io/badge/Timezone-IST%20(GMT%2B5%3A30)-ff9900?style=flat-square&logo=clockify&logoColor=white" alt="Timezone" />
+  </p>
+
+<!-- LIVE_TIME_START -->
+  <p align="center">
+    📍 <strong>Visakhapatnam, India</strong> • 🕒 <strong>IST (GMT+5:30, Mumbai):</strong> Monday, 30 November 2026, 02:30 PM
+  </p>
+<!-- LIVE_TIME_END -->
 </div>
 
 ---
