@@ -66,12 +66,8 @@
 | Repository | Description | Key Tech |
 |:---|:---|:---|
 | **[DocuMind AI](https://github.com/Akhilcharankumarpujari/DocuMind)** | Enterprise AI-powered PDF document intelligence & conversational RAG platform with citation navigation | `.NET 10` • `React 19` • `Azure OpenAI` • `Qdrant` • `Docker` |
-| **[Projexora](https://github.com/Akhilcharankumarpujari/Projexora)** | Developer showcase and project portfolio hub | `HTML5` • `CSS3` • `JavaScript` |
-| **[Quiz_App](https://github.com/Akhilcharankumarpujari/Quiz_App)** | Interactive quiz application with dynamic scoring and state management | `JavaScript` • `HTML5` • `CSS3` |
-| **[Sudoku-](https://github.com/Akhilcharankumarpujari/Sudoku-)** | Interactive Sudoku solver and game engine with logic validation | `JavaScript` • `Algorithms` |
-| **[gate-pass-system](https://github.com/Akhilcharankumarpujari/gate-pass-system)** | Access management and digital pass approval workflow system | `HTML` • `CSS` • `JavaScript` |
-| **[RFID-Access-System](https://github.com/Akhilcharankumarpujari/RFID-Access-System)** | Hardware access control and verification system with RFID integration | `C++` • `Embedded` • `Hardware` |
-| **[MQTT-Bluetooth](https://github.com/Akhilcharankumarpujari/MQTT-Bluetooth)** | Wireless IoT messaging and communication bridge | `C++` • `MQTT` • `Bluetooth` |
+| **[ResuMind AI](https://github.com/Akhilcharankumarpujari/ResuMind)** | AI-powered resume analyzer, ATS scoring engine, and smart career enhancement platform | `React` • `Node.js` • `Express` • `OpenAI API` • `MongoDB` |
+| **[DevShort](https://github.com/Akhilcharankumarpujari/DevShort)** | High-performance developer URL shortener, custom alias generator, and link analytics platform | `Node.js` • `Express` • `MongoDB` • `REST API` |
 
 ---
 
