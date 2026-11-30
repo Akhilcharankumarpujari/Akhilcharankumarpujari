@@ -16,12 +16,6 @@
     <img src="https://img.shields.io/badge/Location-Visakhapatnam%2C%20India-blue?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
     <img src="https://img.shields.io/badge/Timezone-IST%20(GMT%2B5%3A30)-ff9900?style=flat-square&logo=clockify&logoColor=white" alt="Timezone" />
   </p>
-
-<!-- LIVE_TIME_START -->
-  <p align="center">
-    📍 <strong>Visakhapatnam, India</strong> • 🕒 <strong>IST (GMT+5:30, Mumbai):</strong> Monday, 30 November 2026, 02:30 PM
-  </p>
-<!-- LIVE_TIME_END -->
 </div>
 
 ---
